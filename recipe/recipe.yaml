@@ -3,7 +3,6 @@ schema_version: 1
 context:
   name: ccflow
   version: "0.10.0"
-  python_min: "3.10"
 
 package:
   name: ${{ name|lower }}
@@ -27,19 +26,14 @@ requirements:
     - python >=${{ python_min }}
     - cloudpathlib
     - cloudpickle
-    - dask
     - deprecated
-    - hydra-core
-    - ipython
     - jinja2
+    - meteorjson
     - narwhals
     - numpy <3
-    - orjson
-    - pandas
+    - packaging
     - pyarrow
     - pydantic >=2.6,<3
-    - smart_open
-    - tenacity
 
 tests:
   - python:
